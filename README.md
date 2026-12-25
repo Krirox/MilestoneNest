@@ -90,7 +90,7 @@ cd ..
 npm install
 ```
 
-**Configuration:**
+**Configuration**
 Ensure that you have the necessary environment variables in the root `.env` file (e.g., for Firebase or API URLs).
 
 **Start the Frontend Development Server:**
